@@ -159,7 +159,3 @@ I build systems across **robotics**, **machine learning**, **AI reliability**, a
 <a href="https://github.com/imjbassi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://imjbassi.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.researchgate.net/profile/Jaiveer-Bassi"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
-
----
-
-*Open to full-time opportunities in robotics software, AI/ML engineering, full-stack development, and AI reliability.*
