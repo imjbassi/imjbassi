@@ -1,9 +1,9 @@
 # 👋 Hi, I'm Jaiveer Bassi
 
-**Founding Engineer** at a YC stealth startup<br>
+**Founding Engineer** at [SE3 Labs](https://se3labs.ai) (YC)<br>
 **MS in Software Engineering** · **BS in Computer Science**
 
-I build systems across **robotics**, **machine learning**, **AI reliability**, and **full-stack software**. My recent work focuses on robot-fault diagnostics, demonstration-data quality, reproducible ML evaluation, and scientific benchmark auditing.
+I build and audit intelligent systems, from robot data pipelines and fault-injection rigs to reproducible machine learning research. At SE3 Labs I focus on robot teleoperation and policy evaluation. My research audits how demonstration quality and evaluation choices shape robot learning results, including a NeurIPS 2026 RoboPAD workshop poster.
 
 ---
 
@@ -19,11 +19,14 @@ I build systems across **robotics**, **machine learning**, **AI reliability**, a
 
 - **[When Does INT8 Actually Accelerate Host-CPU Inference? A Reproducible Audit of MobileNetV2 Conversion and Packaging](https://github.com/imjbassi/efficient-ai-edge-deployment)**: Shows that INT8 latency depends on backend delegation and quantization granularity, alongside paired accuracy and packaging controls. Released as [v1.2.0 on Zenodo](https://doi.org/10.5281/zenodo.22758817), not yet submitted for peer review.
 
-- **[Conditioning and Directionality in Adversarial Transfer on CIFAR-10](https://github.com/imjbassi/transferability-of-adversarial-attacks)**: Denominator-aware full-test study across three architectures and three training seeds. Available as a preprint, with an [archived reproducibility release](https://doi.org/10.5281/zenodo.22737839).
-
 - **[Complete Patient-Level Leakage Among Traceable Images in a Widely Used Brain Tumor MRI Benchmark](https://github.com/imjbassi/brain-tumor-mri-classification)**: Finds complete patient overlap among traceable tumor test images plus substantial duplicate contamination, and releases patient-disjoint folds. Under review at Scientific Reports (in peer review since October 2026), with a [Zenodo artifact](https://doi.org/10.5281/zenodo.22755070).
 
 - **[Sampling Budget Biases Apparent Metastable-State Counts in Molecular Simulation](https://github.com/imjbassi/state-count-sampling-bias)**: Controlled synthetic landscapes and two independent alanine-dipeptide trajectories show how sampling budget can inflate apparent state counts. Under review at JCTC (submitted September 15, 2026), with a [ChemRxiv preprint](https://chemrxiv.org/doc/3ca81cab-c111-4416-99f8-0b2654e38da7) and a [versioned Zenodo dataset](https://doi.org/10.5281/zenodo.22754433).
+
+- **[Reduced Frontoparietal-Visual Connectivity in Aphantasia: An Audit of the Imaging Evidence](https://github.com/imjbassi/aphantasia-connectivity-audit)**: Audits 19 neuroimaging studies and 33 citing sentences across 16 sources. Every resting-state comparison was null, and none of the ten sources citing the largest study reported its null control comparison. Developed during the Stanford Undergraduate Research Fellowship. Available as a preprint, with a [Zenodo archive](https://doi.org/10.5281/zenodo.24415812).
+
+- **[Conditioning and Directionality in Adversarial Transfer on CIFAR-10](https://github.com/imjbassi/transferability-of-adversarial-attacks)**: Denominator-aware full-test study across three architectures and three training seeds. Available as a preprint, with an [archived reproducibility release](https://doi.org/10.5281/zenodo.22737839).
+
 ---
 
 ## Technical Skills
@@ -70,31 +73,31 @@ I build systems across **robotics**, **machine learning**, **AI reliability**, a
 
 - **[Scribbot](https://github.com/imjbassi/scribbot)** — A low-cost, mostly 3D-printed desktop robot arm that draws on a 3 × 3 inch sticky note: an MG90S base on a 2:1 printed gear, MG996R shoulder and elbow, an MG90S wrist, and a gravity pen holder, driven by an Arduino Nano and PCA9685 servo driver, with OpenSCAD sources, printable STLs, and stage-by-stage build guides.
 
-- **[openpi Language-Steerability Demo](https://github.com/imjbassi/openpi-steerability-demo)** — Runs the public π0.5 LIBERO checkpoint in a single simulated scene with different language instructions and scores success with the simulator's own goal checks. Trained and paraphrased prompts succeed 10/10, while novel object recombinations drop as low as 1/10.
+- **[openpi Language Steerability Demo](https://github.com/imjbassi/openpi-steerability-demo)** — Runs the public π0.5 LIBERO checkpoint in a single simulated scene with different language instructions and scores success with the simulator's own goal checks. Trained and paraphrased prompts succeed 10/10, while novel object recombinations drop as low as 1/10.
 
-- **[UR5e RTDE Fault-Injection Harness](https://github.com/imjbassi/ur5e-rtde-harness)** — Drives a simulated UR5e over RTDE, the same interface used by production UR5e cells, logs synchronized joint telemetry, and deliberately induces connection faults to characterize whether the client fails with a clean exception, a hang, or a native crash.
+- **[UR5e RTDE Harness](https://github.com/imjbassi/ur5e-rtde-harness)** — Drives a simulated UR5e over RTDE, the same interface used by production UR5e cells, logs synchronized joint telemetry, and deliberately induces connection faults to characterize whether the client fails with a clean exception, a hang, or a native crash.
 
 - **[Demonstration Quality Robustness](https://github.com/imjbassi/demo-quality-robustness)** — Controlled simulation study of 660 policy fits measuring how specific demonstration failure modes degrade closed-loop policy performance, and how poorly open-loop evaluation tracks that damage. [Paper (PDF)](https://github.com/imjbassi/demo-quality-robustness/blob/master/paper.pdf).
 
-- **[Grasp Annotation Dataset Pipeline](https://github.com/imjbassi/grasp-annotation-dataset)** — Data-ops pipeline that samples public robot-arm video into frames, provisions a Labelbox project with a grasp-focused ontology, and exports completed labels as COCO JSON. Each frame can carry a `grasp_event` bounding box, an `object_contact` keypoint, and a `failure_mode` label (drop, miss, collision, timeout, or success).
+- **[Grasp Annotation Pipeline](https://github.com/imjbassi/grasp-annotation-dataset)** — Data-ops pipeline that samples public robot-arm video into frames, provisions a Labelbox project with a grasp-focused ontology, and exports completed labels as COCO JSON. Each frame can carry a `grasp_event` bounding box, an `object_contact` keypoint, and a `failure_mode` label (drop, miss, collision, timeout, or success).
 
-- **[GELLO-Style Leader–Follower Arm](https://github.com/imjbassi/gello-lite)** — Approximately $30 potentiometer-based teleoperation rig using direct joint-space control without inverse kinematics. [Article on Medium](https://imjbassi.medium.com/a-30-teleoperation-rig-rebuilding-the-core-idea-behind-robot-demonstration-data-69df3d1431f3).
+- **[A $30 Teleoperation Rig](https://github.com/imjbassi/gello-lite)** — GELLO-style leader–follower arm built from potentiometers for about $30, using direct joint-space control without inverse kinematics. [Article on Medium](https://imjbassi.medium.com/a-30-teleoperation-rig-rebuilding-the-core-idea-behind-robot-demonstration-data-69df3d1431f3).
 
-- **[CAN Bus Fault Injector](https://github.com/imjbassi/can-bus-fault-injector)** — Three-node Arduino/MCP2515 CAN bus with SocketCAN monitoring and a documented catalog of physical and protocol-level faults. [Article on Medium](https://imjbassi.medium.com/simulating-real-robot-failures-a3c62fbfc62d).
+- **[Simulating Real Robot Failures on a Breadboard](https://github.com/imjbassi/can-bus-fault-injector)** — Three-node Arduino/MCP2515 CAN bus with SocketCAN monitoring and a documented catalog of physical and protocol-level faults. [Article on Medium](https://imjbassi.medium.com/simulating-real-robot-failures-a3c62fbfc62d).
 
-- **[Chess-RL Engine](https://github.com/imjbassi/chess-reinforcement-learning)** — AlphaZero-inspired engine that learns only through self-play: a C++ bitboard move generator exposed through pybind11, a PyTorch policy/value network on an 18-channel board encoding, and a PyGame interface showing move probabilities in real time.
+- **[Chess RL Engine](https://github.com/imjbassi/chess-reinforcement-learning)** — AlphaZero-inspired engine that learns only through self-play: a C++ bitboard move generator exposed through pybind11, a PyTorch policy/value network on an 18-channel board encoding, and a PyGame interface showing move probabilities in real time.
 
 - **[Neural Net Mapper](https://github.com/imjbassi/neural-net-mapper)** — Trains an MLP on a synthetic shapes dataset and renders an animated map of its inner workings: neuron activations, weight signs and magnitudes, dropout, predictions, and live loss/accuracy curves.
 
 - **[MedStract](https://medstract.net)** — Flask web app that retrieves peer-reviewed abstracts from PubMed and turns them into summaries calibrated to four reading levels, from the general public to the domain expert, with question answering over the results, publication-trend charts, and citation exports (APA, MLA, Chicago, Vancouver, BibTeX, RIS).
 
-- **[Castline Studio](https://castline.studio)** — Production e-commerce order system with client-side STL analysis, Etsy and shipping integrations, and automated email.
+- **[Castline Studio Order System](https://castline.studio)** — Production e-commerce order system with client-side STL analysis, Etsy and shipping integrations, and automated email.
 
 ---
 
 ## Experience
 
-### Founding Engineer — *YC Stealth Startup*
+### Founding Engineer — *[SE3 Labs](https://se3labs.ai) (YC)*
 *October 2026–Present*
 
 - Built the browser-based operator console used to run teleoperation and policy evaluations on bimanual robot stations, including live camera feeds, episode control, scoring, and authentication.
@@ -103,28 +106,35 @@ I build systems across **robotics**, **machine learning**, **AI reliability**, a
 - Designed a six-DOF Dynamixel GELLO-style leader arm in CAD and delivered printable parts, firmware, and an assembly guide.
 
 ### Stanford Undergraduate Research Fellow — *Stanford University*
-*Stanford, CA · September 2026–Present*
+*Stanford, CA · September 2026–December 2026*
 
-- Conduct mentor-guided independent research by developing a core curiosity question, evaluating primary scientific literature, and formulating testable hypotheses.
+- Investigated why people with aphantasia cannot form mental images under a Stanford neuroscience mentor, and developed the question into a preprint auditing the imaging evidence for reduced brain connectivity.
+- Designed an fMRI experiment with positive and negative controls, and critiqued peer-reviewed imaging studies for sample size, blinding, reproducibility, and causal claims.
+- Completed the Deisseroth Lab's GTCA workshop at Stanford on optogenetics, neuroscience, multiomics, and stroke research, engaging lab researchers and faculty in Q&A.
 
 ### AI Robot Operator II — *Physical Intelligence*
 *San Francisco, CA · May 2026–October 2026*
 
-- Generate high-quality demonstrations for general-purpose robotics foundation models by teleoperating robotic arms through manipulation, sorting, and assembly tasks.
-- Evaluate model behavior against quality benchmarks, identify edge cases and failure modes, and annotate task data for model development.
-- Diagnose recurring hardware–software faults across distributed robotics systems by tracing failures through service logs and documenting root causes for engineering teams.
+- Triaged recurring hardware-software faults across the robotics stack, traced service logs to isolate root causes, and documented reproducible findings for engineering teams.
+- Evaluated policy rollouts against task criteria, identified failure modes and edge cases, annotated executions, and enforced data-quality thresholds used in model development.
+- Generated high-quality demonstration data for general-purpose robotics foundation models by teleoperating robotic arms through manipulation, sorting, and assembly tasks.
 
 ### Contracted AI Response Evaluator — *Handshake AI*
-*Remote · April 2026–June 2026*
+*Remote · March 2026–June 2026*
 
-- Evaluated LLM-generated code and technical responses across AI/ML and software-engineering domains, scoring correctness, instruction following, and writing quality.
+- Evaluated LLM-generated code and technical responses across Python, C#/.NET, AI/ML, and software engineering for correctness, instruction following, and technical clarity.
+
+### Operator & Software Developer — *Castline Studio*
+*Vallejo, CA · January 2026–April 2026*
+
+- Operated resin 3D-printing production for an e-commerce business generating $2K+/month across 100+ product listings, including calibration, curing, post-processing, and tolerance control.
+- Built an order-management platform with client-side STL parsing for automated geometry, volume, dimension, and print-cost calculations.
 
 ### Software Developer — *Kaiser Permanente*
 *Berkeley, CA · October 2023–June 2024*
 
-- Developed a React, Express, REST, and SQL application for uploading, processing, and reviewing clinical-laboratory instrument data.
-- Built validated data pipelines that consolidated more than 50 instrument fields into an automated upload workflow.
-- Investigated data-recording defects, documented failure patterns, and improved pipeline reliability.
+- Developed a full-stack application using React, Express, RESTful APIs, and SQL for uploading, processing, and reviewing clinical laboratory instrument data across multiple departments.
+- Added validation and error logging to a 50+ column instrument-data workflow; diagnosed faulty recordings and documented recurring failure patterns to improve pipeline reliability.
 
 ---
 
