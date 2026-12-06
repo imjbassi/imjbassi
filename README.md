@@ -119,7 +119,7 @@ I build and audit intelligent systems, from robot data pipelines and fault-injec
 - Evaluated policy rollouts against task criteria, identified failure modes and edge cases, annotated executions, and enforced data-quality thresholds used in model development.
 - Generated high-quality demonstration data for general-purpose robotics foundation models by teleoperating robotic arms through manipulation, sorting, and assembly tasks.
 
-### Contracted AI Response Evaluator — *Handshake AI*
+### AI Response Evaluator — *Handshake*
 *Remote · March 2026–June 2026*
 
 - Evaluated LLM-generated code and technical responses across Python, C#/.NET, AI/ML, and software engineering for correctness, instruction following, and technical clarity.
