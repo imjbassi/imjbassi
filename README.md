@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Jaiveer Bassi
 
 **Founding Engineer** at [SE3 Labs](https://se3labs.ai) (YC)<br>
-**MS in Software Engineering** · **BS in Computer Science**
+**MS in Computer Software Engineering** · **BS in Computer Science**
 
 I build and audit intelligent systems, from robot data pipelines and fault-injection rigs to reproducible machine learning research. At SE3 Labs I focus on robot teleoperation and policy evaluation. My research audits how demonstration quality and evaluation choices shape robot learning results, including a NeurIPS 2026 RoboPAD workshop poster.
 
@@ -159,7 +159,7 @@ I build and audit intelligent systems, from robot data pipelines and fault-injec
 
 ## Education
 
-- **MS, Software Engineering** — Grand Canyon University *(May 2024–October 2025)*
+- **MS, Computer Software Engineering** — Grand Canyon University *(May 2024–October 2025)*
 - **BS, Computer Science** — University of Silicon Valley *(May 2021–August 2023)*
 
 ---
