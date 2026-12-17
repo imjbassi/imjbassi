@@ -3,7 +3,7 @@
 **Founding Engineer** at [SE3 Labs](https://se3labs.ai) (YC)<br>
 **MS in Computer Software Engineering** · **BS in Computer Science**
 
-I build and audit intelligent systems, from robot data pipelines and fault-injection rigs to reproducible machine learning research. At SE3 Labs I build tools for robot teleoperation and policy evaluation. My research audits how demonstration quality and evaluation choices shape robot learning results, including a NeurIPS 2026 RoboPAD workshop poster and a CoRL 2026 SimBench2Real lightning talk.
+I build and audit intelligent systems, from robot data pipelines and fault injection rigs to reproducible machine learning research. At SE3 Labs I build tools for robot teleoperation and policy evaluation. My research audits how demonstration quality and evaluation choices shape robot learning results, including a NeurIPS 2026 RoboPAD workshop poster and a CoRL 2026 SimBench2Real lightning talk.
 
 ---
 
