@@ -162,6 +162,7 @@ I build and audit intelligent systems, from robot data pipelines and fault-injec
 
 ## Connect
 
+<a href="mailto:jaiveerbassi@yahoo.com"><img src="https://img.shields.io/badge/Email-6001D2?style=for-the-badge" alt="Email"></a>
 <a href="https://www.linkedin.com/in/jaiveer-bassi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/imjbassi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://imjbassi.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
