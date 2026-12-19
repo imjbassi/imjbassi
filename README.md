@@ -86,7 +86,7 @@ I build and audit intelligent systems, from robot data pipelines and fault injec
 
 - **[Neural Net Mapper](https://github.com/imjbassi/neural-net-mapper)** — Trains an MLP on a synthetic shapes dataset and renders an animated map of its inner workings: neuron activations, weight signs and magnitudes, dropout, predictions, and live loss/accuracy curves.
 
-- **[MedStract](https://medstract.net)** — Flask web app that retrieves peer-reviewed abstracts from PubMed and turns them into summaries calibrated to four reading levels, from the general public to the domain expert, with question answering over the results, publication-trend charts, and citation exports (APA, MLA, Chicago, Vancouver, BibTeX, RIS).
+- **[MedStract](https://medstract.net)** — Flask web app that searches PubMed and shortens abstracts to their key sentences for four audiences, from the general public to the domain expert, with question answering over the results, publication-trend charts, and citations in six formats (APA, MLA, Chicago, Vancouver, BibTeX, RIS).
 
 - **[Castline Studio Order System](https://castline.studio)** — Production custom order system with client-side STL analysis, Etsy integration, shipping estimates, automated email, and deployment on Vercel.
 
