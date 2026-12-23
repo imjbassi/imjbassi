@@ -136,6 +136,7 @@ I build and audit intelligent systems, from robot data pipelines and fault injec
 
 ## Certifications
 
+- **[Science Small Groups @ Stanford, Fall 2026 Certificate of Completion](https://imjbassi.github.io/credentials/science-small-groups-stanford-fall-2026-certificate.pdf)** *(November 2026)*
 - **[NVIDIA Getting Started with Accelerated Computing in Modern CUDA C++](https://learn.nvidia.com/certificates?id=eaNdEd3OSJ-b3kGRexaGkg)** *(September 2026)*
 - **[HackerRank Software Engineer Certificate](https://www.hackerrank.com/certificates/fa189046801d)** *(March 2026)*
 - **[Cisco Network Support and Security](https://www.credly.com/badges/9d0c624f-c2ea-4dde-9edf-f7ab096b3003/public_url)** *(September 2025)*
