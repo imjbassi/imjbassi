@@ -88,7 +88,7 @@ I build and audit intelligent systems, from robot data pipelines and fault injec
 
 - **[MedStract](https://medstract.net)** — Flask web app that searches PubMed and shortens abstracts to their key sentences for four audiences, from the general public to the domain expert, with question answering over the results, publication-trend charts, and citations in six formats (APA, MLA, Chicago, Vancouver, BibTeX, RIS).
 
-- **[Castline Studio Order System](https://castline.studio)** — Production custom order system with client-side STL analysis, shipping estimates, automated email, and deployment on Vercel.
+- **[Castline Studio Order System](https://castline.studio)** — Custom order system with client-side STL analysis, shipping estimates, automated email, and deployment on Vercel. Closed to new orders since December 2026.
 
 ---
 
