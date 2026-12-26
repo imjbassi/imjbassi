@@ -155,7 +155,6 @@ I build and audit intelligent systems, from robot data pipelines and fault injec
 
 ## Education
 
-- **AS, Chemistry (in progress)** — Solano Community College *(June 2026–Present)*
 - **MS, Computer Software Engineering** — Grand Canyon University *(May 2024–October 2025)*
 - **BS, Computer Science** — University of Silicon Valley *(May 2021–August 2023)*
 
